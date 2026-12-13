@@ -1,0 +1,34 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables
+.env
+.env.*
+
+# Generated runtime exports & reports (Question 3)
+KMeans_EM_Clustering_Report_*.xlsx
+Unsupervised_Clustering_Report.html
+*.xlsx
+*.xls
+
+# Keep core dataset, ignore uploaded temp CSVs
+data/*.csv
+!data/social_media_dataset.csv
+
+# IDE & OS files (VS Code & Windows)
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
